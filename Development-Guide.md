@@ -191,9 +191,9 @@ go mod download
 
 ## Next Steps
 
-- Configure your environment variables: [Environment Variables](Environment-Variables.md)
-- Learn how to use the gateway: [Gateway Usage Flow](Gateway-Usage-Flow.md)
-- Understand security considerations: [Security Considerations](Security-Considerations.md)
+- Configure your environment variables: [Environment Variables](Environment-Variables)
+- Learn how to use the gateway: [Gateway Usage Flow](Gateway-Usage-Flow)
+- Understand security considerations: [Security Considerations](Security-Considerations)
 
 ---
 
