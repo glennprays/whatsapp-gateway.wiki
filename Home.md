@@ -5,12 +5,13 @@ Welcome to the WhatsApp Gateway documentation! This wiki provides comprehensive 
 ## Documentation Pages
 
 ### Getting Started
-- **[Development Guide](Development-Guide)** - Learn how to run the gateway in development mode and build with Docker
-- **[Environment Variables](Environment-Variables)** - Complete reference for all configuration options
+- **[Development Guide](Development-Guide.md)** - Learn how to run the gateway in development mode and build with Docker
+- **[Environment Variables](Environment-Variables.md)** - Complete reference for all configuration options
+- **[Architecture Guide](Architecture-Guide.md)** - Understand the Clean Architecture design and patterns
 
 ### Usage Guides
-- **[Gateway Usage Flow](Gateway-Usage-Flow)** - Step-by-step guide on how to use the gateway API
-- **[Security Considerations](Security-Considerations)** - Important security warnings and best practices
+- **[Gateway Usage Flow](Gateway-Usage-Flow.md)** - Step-by-step guide on how to use the gateway API
+- **[Security Considerations](Security-Considerations.md)** - Important security warnings and best practices
 
 ## Quick Links
 

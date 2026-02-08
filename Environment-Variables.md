@@ -243,9 +243,9 @@ WHATSAPP_WEBHOOK_HMAC_ENCRYPTION_MASTER_KEY=<secure-random-hex-32-chars>
 
 ## Next Steps
 
-- [Development Guide](Development-Guide) - Learn how to run the gateway
-- [Gateway Usage Flow](Gateway-Usage-Flow) - Understand how to use the API
-- [Security Considerations](Security-Considerations) - Important security information
+- [Development Guide](Development-Guide.md) - Learn how to run the gateway
+- [Gateway Usage Flow](Gateway-Usage-Flow.md) - Understand how to use the API
+- [Security Considerations](Security-Considerations.md) - Important security information
 
 ---
 

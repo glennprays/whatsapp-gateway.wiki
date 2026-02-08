@@ -156,7 +156,7 @@ Webhooks allow the gateway to notify your backend when WhatsApp events occur.
 Currently, the gateway sends webhook notifications for:
 - **Incoming messages** - When you receive a message on WhatsApp
 
-**Note:** For detailed information about webhook payload structure and additional events, refer to the [Swagger documentation](https://github.com/glennprays/whatsapp-gateway/blob/main/docs/swagger.yaml).
+**Note:** For detailed information about webhook payload structure and additional events, refer to the [Swagger documentation](../docs/swagger.yaml).
 
 ### Register a Webhook
 
@@ -291,9 +291,9 @@ For detailed API specifications and all available endpoints, refer to:
 
 ## Next Steps
 
-- [Security Considerations](Security-Considerations) - **Important security warnings** (must read!)
-- [Environment Variables](Environment-Variables) - Configure your gateway
-- [Development Guide](Development-Guide) - Set up your development environment
+- [Security Considerations](Security-Considerations.md) - **Important security warnings** (must read!)
+- [Environment Variables](Environment-Variables.md) - Configure your gateway
+- [Development Guide](Development-Guide.md) - Set up your development environment
 
 ---
 
